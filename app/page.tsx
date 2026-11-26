@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Faq, FinalCta, JsonLd, Shot, StoreButton } from "@/components/ui";
+import { Faq, FinalCta, JsonLd, Shot, StoreButtons } from "@/components/ui";
 import { FEATURES, GUIDES } from "@/lib/content";
 import { DESCRIPTION, FAQ, FACTS } from "@/lib/site";
 import { appLd, faqLd } from "@/lib/schema";
@@ -27,8 +27,7 @@ export default function Home() {
               Prop up your iPhone and shadow box. Ringwise names and counts every jab, cross, hook and uppercut, live, then tells you what to fix.
             </p>
             <div className="cta">
-              <StoreButton />
-              <Link className="btn ghost" href="#how">How it works</Link>
+              <StoreButtons />
             </div>
             <p className="note">No trackers. No bag needed. Camera frames never leave your iPhone.</p>
           </div>

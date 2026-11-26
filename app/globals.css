@@ -176,3 +176,23 @@ section { padding: 72px 0; }
 @media (max-width: 760px) { .foot .wrap { grid-template-columns: 1fr 1fr; } .foot .wrap > :first-child { grid-column: 1 / -1; } }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* android waitlist */
+.store-buttons { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.final .store-buttons { justify-content: center; margin-top: 28px; }
+.final .store-buttons .btn { margin-top: 0; }
+.btn.android svg { color: #3ddc84; width: 20px; height: 20px; }
+.waitlist { display: flex; gap: 10px; margin-top: 30px; max-width: 520px; flex-wrap: wrap; }
+.waitlist input[type=email] {
+  flex: 1 1 240px; min-width: 0; padding: 15px 20px; border-radius: 999px; font: inherit; font-size: 17px;
+  background: var(--surface); color: var(--text); border: 1px solid var(--line); outline: none;
+}
+.waitlist input[type=email]:focus { border-color: var(--accent); }
+.waitlist .btn { border: 0; cursor: pointer; background: var(--accent); color: #fff; }
+.waitlist .btn:disabled { opacity: .6; cursor: default; }
+.waitlist .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.waitlist-msg { margin-top: 14px; font-size: 15px; }
+.waitlist-msg.ok { color: var(--green); }
+.waitlist-msg.err { color: var(--accent); }
+.waitlist-done { margin-top: 30px; padding: 22px 24px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); max-width: 520px; }
+.waitlist-done b { display: block; font-size: 19px; margin-bottom: 4px; }

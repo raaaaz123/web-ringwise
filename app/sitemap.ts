@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...FEATURES.map((f) => at(`/${f.slug}/`, 0.9)),
     at("/learn/", 0.8),
     ...GUIDES.map((g) => at(`/learn/${g.slug}/`, 0.7)),
+    at("/android/", 0.5),
     at("/support/", 0.4),
     at("/privacy/", 0.3),
     at("/terms/", 0.3),

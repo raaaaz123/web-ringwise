@@ -23,6 +23,9 @@ Your display name, country flag, level, XP, rating and win-loss record are shown
 ## Video reports
 When you request a video report (Analyze), Ringwise sends **up to 16 still frames** from that clip and the **numbers it measured** to the Ringwise server. The server passes them to **Amazon Bedrock** (Amazon Web Services), where an AI model writes your report. The frames are used for that one request and are not stored. The finished report is saved to your account. Amazon Bedrock does not use your data to train models. You can turn this off in Settings > Video coach.
 
+## Android waitlist
+If you join the Android waitlist on our website, we keep the email address you enter, your browser language and the page you joined from. We use it only to email you when Ringwise launches on Android, then delete the list. Email us to be removed sooner.
+
 ## What we never do
 - No advertising and no third-party analytics.
 - No selling or sharing of your data with anyone.

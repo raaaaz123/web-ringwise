@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Faq, FinalCta, JsonLd, Shot, StoreButton } from "@/components/ui";
+import { Faq, FinalCta, JsonLd, Shot, StoreButtons } from "@/components/ui";
 import { FEATURES } from "@/lib/content";
 import { og } from "@/lib/site";
 import { appLd, crumbsLd, faqLd } from "@/lib/schema";
@@ -29,7 +29,7 @@ export default async function FeaturePage({ params }: { params: Promise<{ slug: 
             <span className="kicker">{f.kicker}</span>
             <h1 className="display h1">{f.h1}</h1>
             <p className="lede" style={{ marginTop: 24 }}>{f.lede}</p>
-            <div className="cta"><StoreButton /></div>
+            <div className="cta"><StoreButtons /></div>
           </div>
           <Shot src={f.shot} alt={f.shotAlt} priority />
         </div>

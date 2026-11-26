@@ -7,6 +7,10 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://ringwiseai
 export const APP_STORE_ID = "6838697548";
 export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
 
+/** Ringwise API (the website only calls the public waitlist form). */
+export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "https://ringwise-api.161.97.84.24.sslip.io").replace(/\/$/, "");
+export const ANDROID_PATH = "/android/";
+
 export const NAME = "Ringwise";
 export const STORE_NAME = "Boxing Training: Ringwise";
 export const TAGLINE = "The boxing coach that sees every punch";

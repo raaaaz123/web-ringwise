@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { APP_STORE_URL, NAME, NAV, SUPPORT_EMAIL } from "@/lib/site";
+import { ANDROID_PATH, APP_STORE_URL, NAME, NAV, SUPPORT_EMAIL } from "@/lib/site";
 import { FEATURES, GUIDES } from "@/lib/content";
 
 export function AppleLogo() {
@@ -16,6 +16,34 @@ export function StoreButton({ ghost = false, label = "Download on the App Store"
       <AppleLogo />
       {label}
     </a>
+  );
+}
+
+export function AndroidLogo() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+      <path d="M17.6 9.48 19.44 6.3a.5.5 0 0 0-.87-.5l-1.87 3.23A11.4 11.4 0 0 0 12 8.05c-1.69 0-3.28.36-4.7.98L5.43 5.8a.5.5 0 0 0-.87.5L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52ZM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Z" />
+    </svg>
+  );
+}
+
+/** Android isn't out yet: this button opens the waitlist. */
+export function AndroidButton({ label = "Join Android waitlist" }: { label?: string }) {
+  return (
+    <Link className="btn ghost android" href={ANDROID_PATH}>
+      <AndroidLogo />
+      {label}
+    </Link>
+  );
+}
+
+/** The App Store button with the Android waitlist next to it. */
+export function StoreButtons() {
+  return (
+    <div className="store-buttons">
+      <StoreButton />
+      <AndroidButton />
+    </div>
   );
 }
 
@@ -68,6 +96,7 @@ export function Footer() {
         <div>
           <h4>Company</h4>
           <ul>
+            <li><Link href={ANDROID_PATH}>Android waitlist</Link></li>
             <li><Link href="/support/">Support</Link></li>
             <li><Link href="/privacy/">Privacy</Link></li>
             <li><Link href="/terms/">Terms</Link></li>
@@ -119,7 +148,7 @@ export function FinalCta({ title = "Your next round starts here" }: { title?: st
         <img className="icon" src="/img/icon-128.png" alt="Ringwise app icon" width={84} height={84} />
         <h2 className="display h2">{title}</h2>
         <p className="lede" style={{ margin: "16px auto 0" }}>Prop up your iPhone, step back and box.</p>
-        <StoreButton />
+        <StoreButtons />
       </div>
     </section>
   );
